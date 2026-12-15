@@ -197,3 +197,5 @@ select.langSelect option { color: #111; }
 @media (max-height: 500px) { .buttons select.langSelect { padding: 8px 14px; font-size: 14px; } .langRow { margin: 2px 0; } }
 /* アラビア語（右から左）：文字の並びだけ右から左にし、画面の配置はそのまま */
 html[dir="rtl"] #hud, html[dir="rtl"] #stageCard, html[dir="rtl"] #harvestPanel, html[dir="rtl"] #swipeHint { direction: rtl; }
+/* タイ語・アラビア語は字間を空けない（アラビア語は文字がつながらなくなるため） */
+html[lang="th"] .pre, html[lang="ar"] .pre { letter-spacing: 0; }

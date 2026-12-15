@@ -103,7 +103,8 @@ const daysLeft = (ev, tt) => Math.max(0, Math.ceil(ev.end - tt));
 Object.assign(msg, {
   // 作業イベントの開始カード
   workCard: (id, ev) => {
-    const when = ev ? `${fmtMonthDay(...md(ev.start))} 〜 ${fmtMonthDay(...md(ev.end - 1))}` : '';
+    const sep = ['ja', 'zh-TW', 'ko'].includes(LANG) ? ' 〜 ' : ' – ';
+    const when = ev ? `${fmtMonthDay(...md(ev.start))}${sep}${fmtMonthDay(...md(ev.end - 1))}` : '';
     return { name: t('work.' + id), todo: t('todo.' + id), eff: t('eff.' + id), when };
   },
   workEvent: (e, r) => {
