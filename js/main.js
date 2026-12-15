@@ -7,7 +7,7 @@ import { createFarmwork } from './farmwork.js';
 import { createStarSky } from './stars.js';
 import { buzz } from './haptics.js';
 import { createAudio } from './audio.js';
-import { LANG, setLang, t as tr, msg, stageText, sekkiText, fmtDate, fmtMonthDay, applyStatic } from './i18n.js';
+import { t as tr, msg, stageText, sekkiText, fmtDate, fmtMonthDay, applyStatic } from './i18n.js';
 import {
   dateLabel, monthDay, sekki, stageOf, sunPosition, moonPosition, weatherOf, WEATHER_LABEL, doyOf,
   HARVEST_START, HARVEST_END, harvestQuality, grade, smooth, clamp, PLANT_START,
@@ -712,7 +712,7 @@ async function shareResult(rec) {
   try {
     if (native && share) await share.share({ title: tr('share'), text, url: SHARE_URL, dialogTitle: tr('share') });
     else if (navigator.share) await navigator.share({ text, url: SHARE_URL });
-    else { await navigator.clipboard.writeText(text + '\n' + SHARE_URL); toast(LANG === 'ja' ? '結果をコピーしました' : 'Copied the result', 3); }
+    else { await navigator.clipboard.writeText(text + '\n' + SHARE_URL); toast(tr('copied'), 3); }
   } catch (e) { /* 共有をやめた */ }
 }
 $('btnPause').onclick = () => { if (shown('menu')) resumeFromPause(); else openPause(); };
@@ -726,8 +726,6 @@ $('btnSound').onclick = () => { const on = audio.toggle(); ui.sound.textContent 
 $('btnCloseMenu').onclick = resumeFromPause;
 $('btnCloseResult').onclick = async () => { $('result').classList.remove('show'); await Ads.showInterstitial(3000); }; // 結果 → 田んぼへ（次の年へ）
 $('btnQuality').textContent = msg.quality(Q.name);
-$('btnLang').textContent = tr('menu.lang');
-$('btnLang').onclick = () => { save(); setLang(LANG === 'ja' ? 'en' : 'ja'); };
 $('btnQuality').onclick = () => { save(); localStorage.setItem('suiden365.quality', qKey === 'high' ? 'low' : 'high'); location.reload(); };
 $('btnReset').onclick = () => {
   if (!confirm(msg.confirmReset())) return;
@@ -756,7 +754,7 @@ syncBanner();
 {
   const now = new Date();
   $('todayLabel').textContent = fmtMonthDay(now.getMonth() + 1, now.getDate());
-  applyStatic();
+  applyStatic(() => { if (state.started) save(); });
   $('btnPause').title = tr('btn.pause');
 }
 addEventListener('keydown', (e) => {

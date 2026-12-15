@@ -186,3 +186,14 @@ body.loading #start .buttons { opacity: .45; pointer-events: none; }
 /* なぞり方の案内は画面のいちばん下に小さく（景色をじゃましない） */
 #swipeHint { bottom: calc(6px + env(safe-area-inset-bottom)); padding: 5px 12px; font-size: 13px; background: rgba(0,0,0,.35); }
 @media (max-height: 500px) { #swipeHint { bottom: calc(4px + env(safe-area-inset-bottom)); font-size: 12px; padding: 4px 10px; } }
+
+/* 言語の選択（タイトル画面と一時停止メニュー） */
+select.langSelect { font: inherit; color: var(--ink); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18);
+  border-radius: 12px; padding: 10px 14px; cursor: pointer; }
+select.langSelect option { color: #111; }
+.buttons select.langSelect { padding: 13px 18px; }
+.langRow { margin: 6px 0 2px; font-size: 14px; }
+.langRow select.langSelect { padding: 6px 10px; font-size: 14px; }
+@media (max-height: 500px) { .buttons select.langSelect { padding: 8px 14px; font-size: 14px; } .langRow { margin: 2px 0; } }
+/* アラビア語（右から左）：文字の並びだけ右から左にし、画面の配置はそのまま */
+html[dir="rtl"] #hud, html[dir="rtl"] #stageCard, html[dir="rtl"] #harvestPanel, html[dir="rtl"] #swipeHint { direction: rtl; }

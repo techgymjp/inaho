@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">水田365日</string>
-    <string name="title_activity_main">水田365日</string>
+    <string name="app_name">Rice Paddy 365</string>
+    <string name="title_activity_main">Rice Paddy 365</string>
     <string name="package_name">jp.techgym.inaho</string>
     <string name="custom_url_scheme">jp.techgym.inaho</string>
     <!-- AdMob のアプリ ID（AdMob の Android アプリ「水田365日」） -->

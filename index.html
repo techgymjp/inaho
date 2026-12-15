@@ -72,10 +72,11 @@
       </div>
       <p class="tiny" data-i18n="start.tiny">1日およそ1分（昼はゆっくり、夜は速く）。音が出ます。</p>
       <!-- web-only -->
-      <p class="storeLink"><a href="https://play.google.com/store/apps/details?id=jp.techgym.inaho" target="_blank" rel="noopener"><span class="ja">▶ Android アプリ版（Google Play）</span><span class="en">▶ Get the Android app (Google Play)</span></a></p>
+      <p class="storeLink"><a id="storeLinkA" href="https://play.google.com/store/apps/details?id=jp.techgym.inaho" target="_blank" rel="noopener">▶ Android アプリ版（Google Play）</a></p>
       <!-- /web-only -->
       <p class="loadingNote" data-i18n="loading">読み込み中…</p>
       <p class="tiny bootError" id="bootError" hidden></p>
+      <p class="langRow"><span aria-hidden="true">🌐</span> <select id="langTitle" class="langSelect"></select></p>
       <p class="tiny footer"><span id="appVersion"></span> ・ <a id="privacyLink" href="https://techgym.jp/privacy-policy/" target="_blank" rel="noopener" data-i18n="privacy">プライバシーポリシー</a><span id="adPrivacy" hidden> ・ <a href="#" id="adPrivacyLink" data-i18n="adPrivacy">広告の設定</a></span></p>
     </div>
   </div>
@@ -89,7 +90,7 @@
         <button id="btnCloseMenu" class="primary" data-i18n="pause.resume">再開する</button>
         <button id="btnPauseHowto" data-i18n="menu.howto">あそびかた</button>
         <button id="btnQuality"></button>
-        <button id="btnLang"></button>
+        <select id="langMenu" class="langSelect"></select>
         <button id="btnToTitle" data-i18n="toTitle">タイトルに戻る</button>
         <button id="btnReset" class="danger" data-i18n="menu.reset">最初からやり直す</button>
       </div>
@@ -158,9 +159,6 @@
     .storeLink { margin: 4px 0 8px; font-size: 14px; }
     .storeLink a { display: inline-block; padding: 7px 16px; border-radius: 18px; border: 1px solid rgba(230,194,90,.7);
       background: rgba(20,24,18,.55); color: #f6e7b8; text-decoration: none; }
-    .storeLink .en { display: none; }
-    html[lang="en"] .storeLink .ja { display: none; }
-    html[lang="en"] .storeLink .en { display: inline; }
     @media (max-height: 500px) { .storeLink { margin: 2px 0 4px; font-size: 12px; } .storeLink a { padding: 4px 12px; } }
     /* スマホの縦画面（Web 版）：なぞり方の案内は、右下の作業パネルのすぐ上に1行で出す */
     @media (max-width: 560px) {
@@ -170,6 +168,16 @@
     }
   </style>
   <script>
+    // Google Play へのリンクの文字（ページの言語に合わせる）
+    (function () {
+      var T = { ja: '▶ Android アプリ版（Google Play）', en: '▶ Get the Android app (Google Play)', es: '▶ Descarga la app para Android (Google Play)',
+        pt: '▶ Baixe o app para Android (Google Play)', de: '▶ Android-App herunterladen (Google Play)', fr: "▶ Télécharger l'appli Android (Google Play)",
+        it: "▶ Scarica l'app per Android (Google Play)", ko: '▶ Android 앱 받기 (Google Play)', 'zh-TW': '▶ 下載 Android 版 App（Google Play）',
+        id: '▶ Unduh aplikasi Android (Google Play)', ru: '▶ Приложение для Android (Google Play)', vi: '▶ Tải ứng dụng Android (Google Play)',
+        tr: '▶ Android uygulamasını indir (Google Play)', th: '▶ ดาวน์โหลดแอป Android (Google Play)', ar: '▶ نزّل تطبيق أندرويد (Google Play)' };
+      function set() { var a = document.getElementById('storeLinkA'); if (a) a.textContent = T[document.documentElement.lang] || T.en; }
+      new MutationObserver(set).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); set();
+    })();
     // 作業パネルの高さに合わせて、案内をその上に置く
     (function () {
       var p = document.getElementById('harvestPanel');
