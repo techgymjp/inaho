@@ -66,7 +66,7 @@ export default {
   'kg': '{kg} kg（{bales}俵）',
   'gradeNow': 'いま刈ると：{g}',
   'helped': '広告での手助け {n}回',
-  'share.text': '水田365日　{y}年目の収穫は {kg}kg（{bales}俵）、{g}でした。{ext} #水田365日',
+  'share.text': '水田365日　{y}年目の収穫は {kg}kg（{bales}俵）、{g}でした。{ext} #水田365日 #techgym',
   'share.ext': '（広告での手助け {n}回）',
   'best': 'これまでの最高：{kg}kg（{y}年目・{g}）',
   'confirmNewGame': 'これまでの続きと記録は消えます。今日の日付から新しく始めますか？',

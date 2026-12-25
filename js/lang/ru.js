@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} кг ({bales} мешк.)',
   'gradeNow': 'Если сжать сейчас: {g}',
   'helped': 'Помощь рекламы: {n}×',
-  'share.text': 'Rice Paddy 365 — урожай года {y}: {kg} кг ({bales} мешк.), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — урожай года {y}: {kg} кг ({bales} мешк.), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (помощь рекламы: {n}×)',
   'best': 'Лучший урожай: {kg} кг (год {y}, {g})',
   'confirmNewGame': 'Сохранённый прогресс и записи будут удалены. Начать новую игру с сегодняшнего дня?',

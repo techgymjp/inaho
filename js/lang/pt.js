@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} sacas)',
   'gradeNow': 'Se cortar agora: {g}',
   'helped': 'Ajuda de anúncios: {n}×',
-  'share.text': 'Rice Paddy 365 — Colheita do ano {y}: {kg} kg ({bales} sacas), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Colheita do ano {y}: {kg} kg ({bales} sacas), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (ajuda de anúncios: {n}×)',
   'best': 'Melhor colheita: {kg} kg (ano {y}, {g})',
   'confirmNewGame': 'Seu progresso salvo e seus registros serão apagados. Começar um novo jogo a partir de hoje?',

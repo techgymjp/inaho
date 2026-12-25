@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} كغ ({bales} أكياس)',
   'gradeNow': 'إن حصدت الآن: {g}',
   'helped': 'بمساعدة الإعلانات {n} مرة',
-  'share.text': 'حصاد العام {y} في Rice Paddy 365: {kg} كغ ({bales} أكياس)، {g}.{ext} #RicePaddy365',
+  'share.text': 'حصاد العام {y} في Rice Paddy 365: {kg} كغ ({bales} أكياس)، {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (بمساعدة الإعلانات {n} مرة)',
   'best': 'أفضل حصاد: {kg} كغ (العام {y}، {g})',
   'confirmNewGame': 'سيُمحى تقدّمك المحفوظ وسجلاتك. هل تبدأ لعبة جديدة من اليوم؟',

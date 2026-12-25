@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} bao)',
   'gradeNow': 'Gặt bây giờ: {g}',
   'helped': 'Quảng cáo đã giúp {n} lần',
-  'share.text': 'Rice Paddy 365 — Mùa gặt năm {y}: {kg} kg ({bales} bao), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Mùa gặt năm {y}: {kg} kg ({bales} bao), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (quảng cáo giúp {n} lần)',
   'best': 'Mùa gặt tốt nhất: {kg} kg (năm {y}, {g})',
   'confirmNewGame': 'Tiến trình đã lưu và nhật ký sẽ bị xóa. Bắt đầu trò chơi mới từ hôm nay?',

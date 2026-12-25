@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} balle)',
   'gradeNow': 'Se tagli ora: {g}',
   'helped': 'Aiuti con annunci: {n}×',
-  'share.text': 'Rice Paddy 365 — Raccolto dell’anno {y}: {kg} kg ({bales} balle), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Raccolto dell’anno {y}: {kg} kg ({bales} balle), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (aiuti con annunci: {n}×)',
   'best': 'Miglior raccolto: {kg} kg (anno {y}, {g})',
   'confirmNewGame': 'I progressi salvati e il registro verranno cancellati. Iniziare una nuova partita da oggi?',

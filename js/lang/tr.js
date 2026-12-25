@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} çuval)',
   'gradeNow': 'Şimdi biçersen: {g}',
   'helped': 'Reklam yardımı: {n}×',
-  'share.text': 'Rice Paddy 365 — {y}. yıl hasadı: {kg} kg ({bales} çuval), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — {y}. yıl hasadı: {kg} kg ({bales} çuval), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (reklam yardımı: {n}×)',
   'best': 'En iyi hasat: {kg} kg ({y}. yıl, {g})',
   'confirmNewGame': 'Kayıtlı ilerlemen ve kayıtların silinecek. Bugünden yeni bir oyun başlatılsın mı?',

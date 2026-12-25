@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} กก. ({bales} กระสอบ)',
   'gradeNow': 'ถ้าเกี่ยวตอนนี้: {g}',
   'helped': 'ได้ความช่วยเหลือจากโฆษณา {n} ครั้ง',
-  'share.text': 'Rice Paddy 365 — ผลผลิตปีที่ {y}: {kg} กก. ({bales} กระสอบ), {g}{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — ผลผลิตปีที่ {y}: {kg} กก. ({bales} กระสอบ), {g}{ext} #RicePaddy365 #techgym',
   'share.ext': ' (ได้ความช่วยเหลือจากโฆษณา {n} ครั้ง)',
   'best': 'ผลผลิตสูงสุด: {kg} กก. (ปีที่ {y}, {g})',
   'confirmNewGame': 'ความคืบหน้าและบันทึกที่บันทึกไว้จะถูกลบ เริ่มเกมใหม่จากวันนี้หรือไม่?',

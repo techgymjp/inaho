@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} karung)',
   'gradeNow': 'Jika dipotong sekarang: {g}',
   'helped': 'Dibantu iklan {n}×',
-  'share.text': 'Rice Paddy 365 — Panen tahun {y}: {kg} kg ({bales} karung), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Panen tahun {y}: {kg} kg ({bales} karung), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (dibantu iklan {n}×)',
   'best': 'Panen terbaik: {kg} kg (tahun {y}, {g})',
   'confirmNewGame': 'Progres dan catatan tersimpan akan dihapus. Mulai permainan baru dari hari ini?',

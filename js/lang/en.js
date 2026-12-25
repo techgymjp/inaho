@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} bales)',
   'gradeNow': 'Cut now: {g}',
   'helped': 'Helped by ads {n}×',
-  'share.text': 'Rice Paddy 365 — Year {y} harvest: {kg} kg ({bales} bales), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Year {y} harvest: {kg} kg ({bales} bales), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (helped by ads {n}×)',
   'best': 'Best harvest: {kg} kg (year {y}, {g})',
   'confirmNewGame': 'Your saved progress and records will be erased. Start a new game from today?',

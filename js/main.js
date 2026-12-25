@@ -704,7 +704,7 @@ $('btnHowtoPlay').onclick = async () => {
 $('btnToTitle').onclick = backToTitle;
 $('btnResultTitle').onclick = () => { $('result').classList.remove('show'); backToTitle(); };
 $('btnShare').onclick = () => shareResult(lastRec);
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-inaho/'; // 紹介記事
+const SHARE_URL = 'https://techgymjp.github.io/inaho/'; // Web版（GitHub Pages）
 async function shareResult(rec) {
   if (!rec) return;
   const text = msg.shareText(rec);

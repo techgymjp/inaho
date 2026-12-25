@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales}가마니)',
   'gradeNow': '지금 베면: {g}',
   'helped': '광고 도움 {n}회',
-  'share.text': 'Rice Paddy 365 — {y}년째 수확: {kg} kg ({bales}가마니), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — {y}년째 수확: {kg} kg ({bales}가마니), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (광고 도움 {n}회)',
   'best': '최고 수확: {kg} kg ({y}년째, {g})',
   'confirmNewGame': '저장된 진행 상황과 기록이 지워져요. 오늘 날짜부터 새로 시작할까요?',

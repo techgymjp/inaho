@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg ({bales} Ballen)',
   'gradeNow': 'Jetzt schneiden: {g}',
   'helped': 'Durch Werbung geholfen: {n}×',
-  'share.text': 'Rice Paddy 365 — Ernte im Jahr {y}: {kg} kg ({bales} Ballen), {g}.{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — Ernte im Jahr {y}: {kg} kg ({bales} Ballen), {g}.{ext} #RicePaddy365 #techgym',
   'share.ext': ' (durch Werbung geholfen: {n}×)',
   'best': 'Beste Ernte: {kg} kg (Jahr {y}, {g})',
   'confirmNewGame': 'Dein gespeicherter Spielstand und deine Chronik werden gelöscht. Ab heute ein neues Spiel starten?',

@@ -87,7 +87,7 @@ export default {
   'kg': '{kg} kg（{bales} 俵）',
   'gradeNow': '現在收割：{g}',
   'helped': '廣告幫忙 {n} 次',
-  'share.text': 'Rice Paddy 365 — 第{y}年收成：{kg} kg（{bales} 俵），{g}。{ext} #RicePaddy365',
+  'share.text': 'Rice Paddy 365 — 第{y}年收成：{kg} kg（{bales} 俵），{g}。{ext} #RicePaddy365 #techgym',
   'share.ext': '（廣告幫忙 {n} 次）',
   'best': '最佳收成：{kg} kg（第{y}年，{g}）',
   'confirmNewGame': '目前的進度與紀錄將被清除。要從今天的日期重新開始嗎？',
